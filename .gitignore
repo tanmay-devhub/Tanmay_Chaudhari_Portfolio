@@ -21,6 +21,8 @@ next-env.d.ts
 # TypeScript
 *.tsbuildinfo
 
+# Resume source (serve via /public/resume.pdf only)
+Tanmay_Chaudhari_Resume.pdf
 
 # OS
 .DS_Store
@@ -41,3 +43,7 @@ npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
+
+# AI / Claude Code
+.claude/
+memory/

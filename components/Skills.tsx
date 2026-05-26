@@ -17,7 +17,7 @@ const SKILLS = [
   {
     num: "04",
     label: "AI / ML",
-    items: ["LLMs", "RAG", "LangChain", "Knowledge Graphs", "Gemini 2.5 Flash", "Groq Whisper", "OpenAI API", "PyTorch", "TensorFlow", "Scikit-learn", "OpenCV", "MTCNN", "Prompt Engineering", "Embeddings"],
+    items: ["LLMs", "RAG", "Agentic AI", "LangChain", "Knowledge Graphs", "Vision Models", "Cross-Encoder Reranking", "Gemini 2.5 Flash", "Groq Whisper", "OpenAI API", "SHAP", "E2B Sandboxes", "PyTorch", "TensorFlow", "Scikit-learn", "OpenCV", "MTCNN", "Prompt Engineering", "Embeddings"],
   },
   {
     num: "05",
@@ -27,7 +27,7 @@ const SKILLS = [
   {
     num: "06",
     label: "Data / Tools",
-    items: ["PostgreSQL", "Neon", "MySQL", "Redis", "Drizzle ORM", "FFmpeg", "Playwright", "Prometheus"],
+    items: ["PostgreSQL", "Neon", "MySQL", "Redis", "Neo4j", "ChromaDB", "MongoDB", "Drizzle ORM", "FFmpeg", "Playwright", "Prometheus"],
   },
 ];
 

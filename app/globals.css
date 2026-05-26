@@ -1377,3 +1377,132 @@ footer {
   .research-card { padding: 24px; }
   .cf-card { padding: 32px 24px; }
 }
+
+/* ============= SCROLL REVEAL =============
+   Gated behind .reveal-ready on <html> so content stays visible
+   before JS hydrates. Reveal rules must match or exceed the
+   hiding rule's specificity (the :not(#hero) adds an id).        */
+
+/* — hide — */
+html.reveal-ready section:not(#hero) > .container > * {
+  opacity: 0;
+  transform: translateY(26px);
+  transition: opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1),
+              transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* — reveal (must beat the hide selector) — */
+html.reveal-ready section:not(#hero).section-in > .container > * { opacity: 1; transform: none; }
+html.reveal-ready section:not(#hero).section-in > .container > *:nth-child(1) { transition-delay: 0.04s; }
+html.reveal-ready section:not(#hero).section-in > .container > *:nth-child(2) { transition-delay: 0.10s; }
+html.reveal-ready section:not(#hero).section-in > .container > *:nth-child(3) { transition-delay: 0.18s; }
+html.reveal-ready section:not(#hero).section-in > .container > *:nth-child(4) { transition-delay: 0.26s; }
+html.reveal-ready section:not(#hero).section-in > .container > *:nth-child(5) { transition-delay: 0.34s; }
+html.reveal-ready section:not(#hero).section-in > .container > *:nth-child(6) { transition-delay: 0.40s; }
+
+/* — stagger cards inside grids (hide) — */
+html.reveal-ready .projects-grid .project-card,
+html.reveal-ready .skills-grid .skill-card,
+html.reveal-ready .exp-grid .exp-card,
+html.reveal-ready .research-grid .research-card,
+html.reveal-ready .edu-card {
+  opacity: 0;
+  transform: translateY(22px);
+  transition: opacity 0.55s cubic-bezier(0.16, 1, 0.3, 1),
+              transform 0.55s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* — stagger cards (reveal — must beat the hide) — */
+html.reveal-ready section.section-in .project-card,
+html.reveal-ready section.section-in .skill-card,
+html.reveal-ready section.section-in .exp-card,
+html.reveal-ready section.section-in .research-card,
+html.reveal-ready section.section-in .edu-card { opacity: 1; transform: none; }
+
+html.reveal-ready section.section-in .project-card:nth-child(1),
+html.reveal-ready section.section-in .skill-card:nth-child(1),
+html.reveal-ready section.section-in .exp-card:nth-child(1),
+html.reveal-ready section.section-in .research-card:nth-child(1),
+html.reveal-ready section.section-in .edu-card:nth-of-type(1) { transition-delay: 0.28s; }
+
+html.reveal-ready section.section-in .project-card:nth-child(2),
+html.reveal-ready section.section-in .skill-card:nth-child(2),
+html.reveal-ready section.section-in .exp-card:nth-child(2),
+html.reveal-ready section.section-in .research-card:nth-child(2),
+html.reveal-ready section.section-in .edu-card:nth-of-type(2) { transition-delay: 0.36s; }
+
+html.reveal-ready section.section-in .project-card:nth-child(3),
+html.reveal-ready section.section-in .skill-card:nth-child(3) { transition-delay: 0.44s; }
+
+html.reveal-ready section.section-in .project-card:nth-child(4),
+html.reveal-ready section.section-in .skill-card:nth-child(4) { transition-delay: 0.52s; }
+
+html.reveal-ready section.section-in .project-card:nth-child(5),
+html.reveal-ready section.section-in .skill-card:nth-child(5) { transition-delay: 0.58s; }
+
+html.reveal-ready section.section-in .project-card:nth-child(6),
+html.reveal-ready section.section-in .skill-card:nth-child(6) { transition-delay: 0.64s; }
+
+html.reveal-ready section.section-in .project-card:nth-child(7) { transition-delay: 0.70s; }
+
+/* ============= FLOATING COMPANION ============= */
+.floating-companion {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 40;
+  cursor: pointer;
+  pointer-events: auto;
+  will-change: transform;
+  filter: drop-shadow(0 0 18px color-mix(in oklch, var(--accent) 25%, transparent));
+  transition: filter 0.3s ease;
+}
+.floating-companion:hover {
+  filter: drop-shadow(0 0 32px color-mix(in oklch, var(--accent) 50%, transparent));
+}
+
+.companion-svg {
+  width: 56px;
+  height: 72px;
+  display: block;
+}
+
+.companion-bubble {
+  position: absolute;
+  bottom: calc(100% + 10px);
+  left: 50%;
+  transform: translateX(-50%) translateY(6px);
+  padding: 6px 14px;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--text-mute);
+  white-space: nowrap;
+  opacity: 0;
+  transition: opacity 0.25s ease, transform 0.25s ease;
+  pointer-events: none;
+  box-shadow: var(--shadow-sm);
+}
+.companion-bubble::after {
+  content: '';
+  position: absolute;
+  bottom: -5px;
+  left: 50%;
+  margin-left: -4.5px;
+  width: 9px;
+  height: 9px;
+  background: var(--bg-card);
+  border-right: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  transform: rotate(45deg);
+}
+.companion-bubble.show {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
+}
+
+@media (max-width: 480px) {
+  .companion-svg { width: 40px; height: 52px; }
+}

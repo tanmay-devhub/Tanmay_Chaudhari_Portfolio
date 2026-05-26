@@ -6,7 +6,7 @@ import "./globals.css";
 export const metadata: Metadata = {
   title: "Tanmay Chaudhari — AI & Software Engineer",
   description:
-    "Tanmay Chaudhari is a Software Engineer specializing in AI systems, backend infrastructure, and full-stack products. MS Computer Science student at Cal State Fullerton, graduating May 2026.",
+    "Tanmay Chaudhari is a Software Engineer specializing in AI systems, backend infrastructure, and full-stack products. MS Computer Science, Cal State Fullerton '26.",
   keywords: [
     "Tanmay Chaudhari",
     "Software Engineer",
@@ -32,14 +32,14 @@ export const metadata: Metadata = {
     url: "https://tanmaychaudhari.vercel.app",
     title: "Tanmay Chaudhari — AI & Software Engineer",
     description:
-      "Building production-grade AI applications and distributed backend infrastructure. MS CS @ CSUF, graduating May 2026.",
+      "Building production-grade AI applications and distributed backend infrastructure. MS CS, CSUF '26.",
     siteName: "Tanmay Chaudhari Portfolio",
   },
   twitter: {
     card: "summary_large_image",
     title: "Tanmay Chaudhari — AI & Software Engineer",
     description:
-      "Building production-grade AI applications and distributed backend infrastructure. MS CS @ CSUF, graduating May 2026.",
+      "Building production-grade AI applications and distributed backend infrastructure. MS CS, CSUF '26.",
   },
   robots: {
     index: true,

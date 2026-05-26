@@ -3,6 +3,7 @@ import { useState, useEffect, useCallback, useRef } from "react";
 import Nav from "@/components/Nav";
 import Hero from "@/components/Hero";
 import About from "@/components/About";
+
 import Projects from "@/components/Projects";
 import Experience from "@/components/Experience";
 import Research from "@/components/Research";
@@ -12,6 +13,7 @@ import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
 import CommandPalette from "@/components/CommandPalette";
 import ResumeModal from "@/components/ResumeModal";
+import FloatingCompanion from "@/components/FloatingCompanion";
 import { IconCheck } from "@/components/Icons";
 
 export default function Page() {
@@ -44,6 +46,29 @@ export default function Page() {
     };
     window.addEventListener("scroll", onScroll, { passive: true });
     return () => window.removeEventListener("scroll", onScroll);
+  }, []);
+
+  /* ── scroll-reveal for all sections below the hero ── */
+  useEffect(() => {
+    const sections = document.querySelectorAll("section:not(#hero)");
+    const obs = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("section-in");
+            obs.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.06, rootMargin: "0px 0px -40px 0px" }
+    );
+    sections.forEach((s) => obs.observe(s));
+    // activate the opacity-0 rules only after the observer is watching
+    document.documentElement.classList.add("reveal-ready");
+    return () => {
+      obs.disconnect();
+      document.documentElement.classList.remove("reveal-ready");
+    };
   }, []);
 
   /* ── ⌘K / Ctrl+K ── */
@@ -118,6 +143,8 @@ export default function Page() {
       </main>
 
       <Footer />
+
+      <FloatingCompanion />
 
       {/* command palette */}
       {cmdOpen && <CommandPalette onClose={() => setCmdOpen(false)} />}

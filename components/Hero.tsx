@@ -28,7 +28,7 @@ export default function Hero({ onContactClick, onResumeClick }: HeroProps) {
             Software Engineer
           </p>
           <p className="hero-intro reveal in d3">
-            I build production-grade AI applications and distributed backend infrastructure from LLM-powered products to container-orchestrated platforms. Currently a Master&apos;s CS student at CSUF, graduating May 2026.
+            I build production-grade AI applications and distributed backend infrastructure from LLM-powered products to container-orchestrated platforms. MS Computer Science, CSUF &apos;26.
           </p>
           <div className="hero-ctas reveal in d4">
             <button

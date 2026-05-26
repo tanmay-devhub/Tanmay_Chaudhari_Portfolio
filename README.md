@@ -1,12 +1,14 @@
-# Tanmay Chaudhari Portfolio
+# Tanmay Chaudhari — Portfolio
 
 Personal portfolio built with Next.js 15, React 19, TypeScript, and Tailwind CSS.
+
+**Live:** [tanmaychaudhari.vercel.app](https://tanmaychaudhari.vercel.app)
 
 ## Stack
 
 - **Framework**: Next.js 15 (App Router, Turbopack)
-- **Language**: TypeScript
-- **Styling**: Tailwind CSS + CSS custom properties
+- **Language**: TypeScript (strict)
+- **Styling**: Tailwind CSS + CSS custom properties (oklch colors)
 - **Font**: Geist Sans / Geist Mono
 - **Contact**: EmailJS (`@emailjs/browser` v4)
 - **Deployment**: Vercel
@@ -46,36 +48,43 @@ Get these from [emailjs.com](https://emailjs.com) → Email Services / Email Tem
 ## Project Structure
 
 ```
-port/
-├── app/
-│   ├── layout.tsx              # Root layout + metadata
-│   ├── page.tsx                # Page orchestrator (theme, scroll, modal, command palette)
-│   └── globals.css             # Global styles and CSS variables
-├── components/
-│   ├── Hero.tsx                # Intro section with photo
-│   ├── About.tsx               # About section
-│   ├── Education.tsx           # Education section
-│   ├── Projects.tsx            # Featured projects (entire card links to GitHub)
-│   ├── Experience.tsx          # Work experience
-│   ├── Research.tsx            # Published research
-│   ├── Skills.tsx              # Tech stack
-│   ├── Contact.tsx             # Contact form (EmailJS)
-│   ├── ResumeModal.tsx         # In-page resume viewer modal
-│   ├── Nav.tsx                 # Sticky nav (tc. links to top, intersection observer)
-│   ├── CommandPalette.tsx      # Ctrl+K / Cmd+K navigation
-│   ├── Footer.tsx
-│   ├── Icons.tsx               # SVG icon library
-│   └── visuals/                # Animated SVG visuals per project card
-│       ├── RAGVisual.tsx
-│       ├── BrowserIsolationVisual.tsx
-│       ├── MockInterviewVisual.tsx
-│       ├── VideoStreamVisual.tsx
-│       └── TrustIDVisual.tsx
-├── public/
-│   ├── resume.pdf              # Resume served at /resume.pdf
-│   └── me.jpg                  # Profile photo
-├── .env.local                  # EmailJS keys (not committed)
-└── .gitignore
+d:\myportfolio\                    ← workspace root
+├── .claude/                       ← Claude Code settings (AI)
+├── .cursor/rules/                 ← Cursor rules (AI)
+├── .gitignore
+└── port/                          ← Next.js portfolio app
+    ├── app/
+    │   ├── layout.tsx             # Root layout + SEO metadata
+    │   ├── page.tsx               # Page orchestrator (theme, scroll-reveal, modals)
+    │   └── globals.css            # All styles — oklch theming, dark/light, animations
+    ├── components/
+    │   ├── Hero.tsx               # Intro section with photo + CTAs
+    │   ├── About.tsx              # About + focus areas
+    │   ├── Education.tsx          # MS & B.Tech cards
+    │   ├── Projects.tsx           # 7 featured projects (linked to GitHub)
+    │   ├── Experience.tsx         # Work experience timeline
+    │   ├── Research.tsx           # Published research papers
+    │   ├── Skills.tsx             # Tech stack grid
+    │   ├── Contact.tsx            # Contact form (EmailJS)
+    │   ├── FloatingCompanion.tsx   # Roaming bot mascot (scroll-driven)
+    │   ├── ResumeModal.tsx        # In-page resume viewer modal
+    │   ├── Nav.tsx                # Floating pill nav with scroll-spy
+    │   ├── CommandPalette.tsx     # ⌘K / Ctrl+K navigation
+    │   ├── Footer.tsx
+    │   ├── Icons.tsx              # SVG icon library
+    │   └── visuals/               # Animated SVG visuals per project card
+    │       ├── PrometheusVisual.tsx
+    │       ├── RAGVisual.tsx
+    │       ├── VisionRAGVisual.tsx
+    │       ├── BrowserIsolationVisual.tsx
+    │       ├── MockInterviewVisual.tsx
+    │       ├── VideoStreamVisual.tsx
+    │       └── TrustIDVisual.tsx
+    ├── public/
+    │   ├── resume.pdf             # Resume served at /resume.pdf
+    │   └── me.jpg                 # Profile photo
+    ├── .env.local                 # EmailJS keys (not committed)
+    └── .gitignore
 ```
 
 ## Sections
@@ -94,11 +103,13 @@ port/
 
 | # | Title | Repo |
 |---|---|---|
-| 01 | RAG Pipeline | `tanmay-devhub/RAG` |
-| 02 | Mini Browser Isolation System | `tanmay-devhub/Mini-Browser-Isolation` |
-| 03 | AI Mock Interview App | `tanmay-devhub/AI-Mock-Intervire-App` |
-| 04 | StreamVault — Video Streaming Platform | `tanmay-devhub/streamvault` |
-| 05 | TrustID — Decentralized Identity Verification | `tanmay-devhub/Trust-ID` |
+| 01 | Prometheus — Autonomous ML Pipeline Builder | [`tanmay-devhub/Prometheus-Autonomous-ML-pipeline-builder`](https://github.com/tanmay-devhub/Prometheus-Autonomous-ML-pipeline-builder) |
+| 02 | GraphRAG Pipeline | [`tanmay-devhub/RAG`](https://github.com/tanmay-devhub/RAG) |
+| 03 | VisionRAG — Multimodal RAG System | [`tanmay-devhub/VisionRAG`](https://github.com/tanmay-devhub/VisionRAG) |
+| 04 | Mini Browser Isolation System | [`tanmay-devhub/Mini-Browser-Isolation`](https://github.com/tanmay-devhub/Mini-Browser-Isolation) |
+| 05 | AI Mock Interview App | [`tanmay-devhub/AI-Mock-Intervire-App`](https://github.com/tanmay-devhub/AI-Mock-Intervire-App) |
+| 06 | StreamVault — Video Streaming Platform | [`tanmay-devhub/streamvault`](https://github.com/tanmay-devhub/streamvault) |
+| 07 | TrustID — Decentralized Identity Verification | [`tanmay-devhub/Trust-ID`](https://github.com/tanmay-devhub/Trust-ID) |
 
 ## Available Scripts
 
@@ -112,17 +123,16 @@ port/
 ## Features
 
 - Dark / light theme toggle with localStorage persistence
-- Command palette (Ctrl+K / Cmd+K) for keyboard navigation
+- Scroll-reveal animations on every section (IntersectionObserver + staggered card entrance)
+- Floating companion bot that roams the page as you scroll (section-aware speech bubble, blinking eyes, click to scroll top)
+- Command palette (⌘K / Ctrl+K) for keyboard navigation
 - Scroll-spy active nav with IntersectionObserver
-- `tc.` brand logo scrolls back to top
 - In-page resume viewer modal (blur backdrop, Escape to close, download button)
-- Contact form via EmailJS, no backend required
-- Entire project card clickable to GitHub repo
-- Animated SVG visuals per project card
-- Green accent left-border on all card types (About, Education, Experience, Research, Skills)
-- Profile photo in hero with circular accent frame
-- Fully responsive (mobile breakpoint at 720px)
+- Contact form via EmailJS — no backend required
+- Animated SVG visuals per project card (Prometheus pipeline, graph/vision RAG, browser pods, etc.)
+- oklch color system with dark (default) and light themes
+- Fully responsive (breakpoints at 480px, 720px, 820px, 860px)
 
 ## Deployment
 
-Push to `main` Vercel auto-deploys on every commit. Add the three `NEXT_PUBLIC_EMAILJS_*` environment variables in Vercel project settings under Environment Variables.
+Push to `main` — Vercel auto-deploys on every commit. Add the three `NEXT_PUBLIC_EMAILJS_*` environment variables in Vercel project settings.

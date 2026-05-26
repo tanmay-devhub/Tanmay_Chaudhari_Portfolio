@@ -1,5 +1,6 @@
 const FOCUS = [
-  "AI / LLM application engineering",
+  "Agentic AI & LLM application engineering",
+  "Multimodal & graph-based RAG systems",
   "Backend & distributed API design",
   "Distributed systems & container orchestration",
   "Cloud-native infrastructure (AWS, K8s, Docker)",
@@ -24,13 +25,14 @@ export default function About() {
               <strong>product engineering</strong>. The deeper the stack, the more interested I am.
             </p>
             <p>
-              My recent work spans <strong>LLM-powered products</strong> built on Gemini and modern TypeScript stacks,{" "}
+              My recent work spans <strong>autonomous agentic AI</strong> Prometheus, an end-to-end ML pipeline builder
+              powered by LLMs and E2B sandboxes <strong>multimodal RAG</strong> with vision models and graph knowledge stores,{" "}
               <strong>distributed browser isolation platforms</strong> with Go and Kubernetes, and{" "}
               <strong>medical imaging pipelines</strong> for neuroscience research achieving 92% accuracy. I care about
               reliability, observability, and code that holds up in production.
             </p>
             <p>
-              Outside of coursework at CSUF where I study Distributed Systems, Neural Networks, and Software Architecture.
+              MS Computer Science from CSUF, where I studied Distributed Systems, Neural Networks, and Software Architecture.
               I ship side projects, dig into systems design, and stay current with the fast-moving AI tooling landscape.
             </p>
           </div>
