@@ -1,4 +1,4 @@
-# Tanmay Chaudhari — Portfolio
+# Tanmay Chaudhari Portfolio
 
 Personal portfolio built with Next.js 15, React 19, TypeScript, and Tailwind CSS.
 
@@ -56,7 +56,7 @@ d:\myportfolio\                    ← workspace root
     ├── app/
     │   ├── layout.tsx             # Root layout + SEO metadata
     │   ├── page.tsx               # Page orchestrator (theme, scroll-reveal, modals)
-    │   └── globals.css            # All styles — oklch theming, dark/light, animations
+    │   └── globals.css            # All styles oklch theming, dark/light, animations
     ├── components/
     │   ├── Hero.tsx               # Intro section with photo + CTAs
     │   ├── About.tsx              # About + focus areas
@@ -103,13 +103,13 @@ d:\myportfolio\                    ← workspace root
 
 | # | Title | Repo |
 |---|---|---|
-| 01 | Prometheus — Autonomous ML Pipeline Builder | [`tanmay-devhub/Prometheus-Autonomous-ML-pipeline-builder`](https://github.com/tanmay-devhub/Prometheus-Autonomous-ML-pipeline-builder) |
+| 01 | Prometheus Autonomous ML Pipeline Builder | [`tanmay-devhub/Prometheus-Autonomous-ML-pipeline-builder`](https://github.com/tanmay-devhub/Prometheus-Autonomous-ML-pipeline-builder) |
 | 02 | GraphRAG Pipeline | [`tanmay-devhub/RAG`](https://github.com/tanmay-devhub/RAG) |
-| 03 | VisionRAG — Multimodal RAG System | [`tanmay-devhub/VisionRAG`](https://github.com/tanmay-devhub/VisionRAG) |
+| 03 | VisionRAG Multimodal RAG System | [`tanmay-devhub/VisionRAG`](https://github.com/tanmay-devhub/VisionRAG) |
 | 04 | Mini Browser Isolation System | [`tanmay-devhub/Mini-Browser-Isolation`](https://github.com/tanmay-devhub/Mini-Browser-Isolation) |
 | 05 | AI Mock Interview App | [`tanmay-devhub/AI-Mock-Intervire-App`](https://github.com/tanmay-devhub/AI-Mock-Intervire-App) |
-| 06 | StreamVault — Video Streaming Platform | [`tanmay-devhub/streamvault`](https://github.com/tanmay-devhub/streamvault) |
-| 07 | TrustID — Decentralized Identity Verification | [`tanmay-devhub/Trust-ID`](https://github.com/tanmay-devhub/Trust-ID) |
+| 06 | StreamVault Video Streaming Platform | [`tanmay-devhub/streamvault`](https://github.com/tanmay-devhub/streamvault) |
+| 07 | TrustID Decentralized Identity Verification | [`tanmay-devhub/Trust-ID`](https://github.com/tanmay-devhub/Trust-ID) |
 
 ## Available Scripts
 
@@ -128,11 +128,11 @@ d:\myportfolio\                    ← workspace root
 - Command palette (⌘K / Ctrl+K) for keyboard navigation
 - Scroll-spy active nav with IntersectionObserver
 - In-page resume viewer modal (blur backdrop, Escape to close, download button)
-- Contact form via EmailJS — no backend required
+- Contact form via EmailJS no backend required
 - Animated SVG visuals per project card (Prometheus pipeline, graph/vision RAG, browser pods, etc.)
 - oklch color system with dark (default) and light themes
 - Fully responsive (breakpoints at 480px, 720px, 820px, 860px)
 
 ## Deployment
 
-Push to `main` — Vercel auto-deploys on every commit. Add the three `NEXT_PUBLIC_EMAILJS_*` environment variables in Vercel project settings.
+Push to `main` Vercel auto-deploys on every commit. Add the three `NEXT_PUBLIC_EMAILJS_*` environment variables in Vercel project settings.
