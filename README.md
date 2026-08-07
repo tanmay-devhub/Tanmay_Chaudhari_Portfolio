@@ -73,12 +73,11 @@ d:\myportfolio\                    ← workspace root
     │   ├── Footer.tsx
     │   ├── Icons.tsx              # SVG icon library
     │   └── visuals/               # Animated SVG visuals per project card
+    │       ├── OptimusDBVisual.tsx
     │       ├── PrometheusVisual.tsx
     │       ├── RAGVisual.tsx
     │       ├── VisionRAGVisual.tsx
     │       ├── BrowserIsolationVisual.tsx
-    │       ├── MockInterviewVisual.tsx
-    │       ├── VideoStreamVisual.tsx
     │       └── TrustIDVisual.tsx
     ├── public/
     │   ├── resume.pdf             # Resume served at /resume.pdf
@@ -103,13 +102,12 @@ d:\myportfolio\                    ← workspace root
 
 | # | Title | Repo |
 |---|---|---|
-| 01 | Prometheus Autonomous ML Pipeline Builder | [`tanmay-devhub/Prometheus-Autonomous-ML-pipeline-builder`](https://github.com/tanmay-devhub/Prometheus-Autonomous-ML-pipeline-builder) |
-| 02 | GraphRAG Pipeline | [`tanmay-devhub/RAG`](https://github.com/tanmay-devhub/RAG) |
-| 03 | VisionRAG Multimodal RAG System | [`tanmay-devhub/VisionRAG`](https://github.com/tanmay-devhub/VisionRAG) |
-| 04 | Mini Browser Isolation System | [`tanmay-devhub/Mini-Browser-Isolation`](https://github.com/tanmay-devhub/Mini-Browser-Isolation) |
-| 05 | AI Mock Interview App | [`tanmay-devhub/AI-Mock-Intervire-App`](https://github.com/tanmay-devhub/AI-Mock-Intervire-App) |
-| 06 | StreamVault Video Streaming Platform | [`tanmay-devhub/streamvault`](https://github.com/tanmay-devhub/streamvault) |
-| 07 | TrustID Decentralized Identity Verification | [`tanmay-devhub/Trust-ID`](https://github.com/tanmay-devhub/Trust-ID) |
+| 01 | OptimusDB AI SQL Query Optimizer | [`tanmay-devhub/OptimusDB`](https://github.com/tanmay-devhub/OptimusDB) |
+| 02 | Prometheus Autonomous ML Pipeline Builder | [`tanmay-devhub/Prometheus-Autonomous-ML-pipeline-builder`](https://github.com/tanmay-devhub/Prometheus-Autonomous-ML-pipeline-builder) |
+| 03 | GraphRAG Pipeline | [`tanmay-devhub/RAG`](https://github.com/tanmay-devhub/RAG) |
+| 04 | VisionRAG Multimodal RAG System | [`tanmay-devhub/VisionRAG`](https://github.com/tanmay-devhub/VisionRAG) |
+| 05 | Mini Browser Isolation System | [`tanmay-devhub/Mini-Browser-Isolation`](https://github.com/tanmay-devhub/Mini-Browser-Isolation) |
+| 06 | TrustID Decentralized Identity Verification | [`tanmay-devhub/Trust-ID`](https://github.com/tanmay-devhub/Trust-ID) |
 
 ## Available Scripts
 
@@ -136,3 +134,7 @@ d:\myportfolio\                    ← workspace root
 ## Deployment
 
 Push to `main` Vercel auto-deploys on every commit. Add the three `NEXT_PUBLIC_EMAILJS_*` environment variables in Vercel project settings.
+
+## License
+
+Released under the [MIT License](./LICENSE). Copyright (c) 2026 Tanmay Chaudhari. Feel free to fork the code and adapt the structure — the written content, resume, and personal branding remain the author's.

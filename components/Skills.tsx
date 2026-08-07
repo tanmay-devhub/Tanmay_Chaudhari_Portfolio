@@ -2,32 +2,110 @@ const SKILLS = [
   {
     num: "01",
     label: "Languages",
-    items: ["Python", "TypeScript", "JavaScript", "Go", "Java", "C++", "SQL", "Swift", "Kotlin"],
+    items: [
+      { icon: "🐍", name: "Python" },
+      { icon: "🔷", name: "TypeScript" },
+      { icon: "🐹", name: "Go" },
+      { icon: "🦀", name: "Rust" },
+      { icon: "☕", name: "Java" },
+      { icon: "⚙️", name: "C/C++" },
+      { icon: "🗄️", name: "SQL" },
+      { icon: "💻", name: "Bash" },
+    ],
   },
   {
     num: "02",
     label: "Frontend",
-    items: ["React", "Next.js", "Tailwind CSS", "shadcn/ui", "Streamlit", "HTML5", "CSS3"],
+    items: [
+      { icon: "⚛️", name: "React" },
+      { icon: "▲", name: "Next.js" },
+      { icon: "🌬️", name: "Tailwind CSS" },
+      { icon: "🧱", name: "shadcn/ui" },
+      { icon: "📄", name: "HTML5" },
+      { icon: "🎨", name: "CSS3" },
+    ],
   },
   {
     num: "03",
     label: "Backend",
-    items: ["Node.js", "Go Gin", "FastAPI", "Django", "Flask", "REST APIs", "WebSockets", "WebRTC"],
+    items: [
+      { icon: "⚡", name: "FastAPI" },
+      { icon: "🎸", name: "Django" },
+      { icon: "🧪", name: "Flask" },
+      { icon: "🟢", name: "Node.js" },
+      { icon: "🍸", name: "Go Gin" },
+      { icon: "🔌", name: "REST APIs" },
+      { icon: "📡", name: "SSE" },
+      { icon: "🔗", name: "WebSockets" },
+      { icon: "📹", name: "WebRTC" },
+    ],
   },
   {
     num: "04",
     label: "AI / ML",
-    items: ["LLMs", "RAG", "Agentic AI", "LangChain", "Knowledge Graphs", "Vision Models", "Cross-Encoder Reranking", "Gemini 2.5 Flash", "Groq Whisper", "OpenAI API", "SHAP", "E2B Sandboxes", "PyTorch", "TensorFlow", "Scikit-learn", "OpenCV", "MTCNN", "Prompt Engineering", "Embeddings"],
+    items: [
+      { icon: "🤖", name: "LLMs" },
+      { icon: "🔍", name: "RAG" },
+      { icon: "🕹️", name: "Agentic AI" },
+      { icon: "⛓️", name: "LangChain" },
+      { icon: "🕸️", name: "LangGraph" },
+      { icon: "🔬", name: "LangSmith" },
+      { icon: "🧩", name: "MCP" },
+      { icon: "🎛️", name: "Fine-tuning" },
+      { icon: "🚄", name: "vLLM" },
+      { icon: "🔢", name: "JAX" },
+      { icon: "🎮", name: "CUDA" },
+      { icon: "🔥", name: "PyTorch" },
+      { icon: "🧠", name: "TensorFlow" },
+      { icon: "📊", name: "Scikit-learn" },
+      { icon: "🗺️", name: "Knowledge Graphs" },
+      { icon: "👁️", name: "Vision Models" },
+      { icon: "🔀", name: "Cross-Encoder Reranking" },
+      { icon: "🧮", name: "Embeddings" },
+      { icon: "💬", name: "Prompt Engineering" },
+      { icon: "🦙", name: "Ollama" },
+      { icon: "🤗", name: "HuggingFace" },
+      { icon: "✨", name: "OpenAI API" },
+      { icon: "⚡", name: "Groq" },
+      { icon: "🌪️", name: "Mistral" },
+      { icon: "📦", name: "E2B Sandboxes" },
+      { icon: "📉", name: "SHAP" },
+    ],
   },
   {
     num: "05",
-    label: "Cloud / Infra",
-    items: ["Docker", "Kubernetes", "AWS EC2/S3/RDS", "Vercel", "GitHub Actions", "Linux", "STUN/TURN", "Grafana"],
+    label: "Cloud / DevOps",
+    items: [
+      { icon: "☁️", name: "AWS" },
+      { icon: "🔷", name: "Azure" },
+      { icon: "🐳", name: "Docker" },
+      { icon: "☸️", name: "Kubernetes" },
+      { icon: "🏗️", name: "Terraform" },
+      { icon: "📈", name: "MLflow" },
+      { icon: "🥬", name: "Celery" },
+      { icon: "🐙", name: "GitHub Actions" },
+      { icon: "🔺", name: "Vercel" },
+      { icon: "🐧", name: "Linux" },
+      { icon: "🌐", name: "STUN/TURN" },
+      { icon: "📊", name: "Grafana" },
+    ],
   },
   {
     num: "06",
     label: "Data / Tools",
-    items: ["PostgreSQL", "Neon", "MySQL", "Redis", "Neo4j", "ChromaDB", "MongoDB", "Drizzle ORM", "FFmpeg", "Playwright", "Prometheus"],
+    items: [
+      { icon: "🐘", name: "PostgreSQL" },
+      { icon: "🐬", name: "MySQL" },
+      { icon: "🍃", name: "MongoDB" },
+      { icon: "🔴", name: "Redis" },
+      { icon: "🕸️", name: "Neo4j" },
+      { icon: "🌈", name: "ChromaDB" },
+      { icon: "🔥", name: "Prometheus" },
+      { icon: "🎭", name: "Playwright" },
+      { icon: "🪶", name: "Claude Code" },
+      { icon: "🖱️", name: "Cursor" },
+      { icon: "📖", name: "Codex" },
+    ],
   },
 ];
 
@@ -46,8 +124,9 @@ export default function Skills() {
               </h4>
               <div className="skill-list" role="list">
                 {s.items.map((item) => (
-                  <span className="skill-pill" key={item} role="listitem">
-                    {item}
+                  <span className="skill-pill" key={item.name} role="listitem">
+                    <span className="skill-icon" aria-hidden="true">{item.icon}</span>
+                    {item.name}
                   </span>
                 ))}
               </div>

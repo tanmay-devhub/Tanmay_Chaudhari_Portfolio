@@ -1,17 +1,28 @@
 "use client";
 import { IconArrowUpRight } from "./Icons";
 import BrowserIsolationVisual from "./visuals/BrowserIsolationVisual";
-import MockInterviewVisual from "./visuals/MockInterviewVisual";
-import VideoStreamVisual from "./visuals/VideoStreamVisual";
 import TrustIDVisual from "./visuals/TrustIDVisual";
 import RAGVisual from "./visuals/RAGVisual";
 import VisionRAGVisual from "./visuals/VisionRAGVisual";
 import PrometheusVisual from "./visuals/PrometheusVisual";
+import OptimusDBVisual from "./visuals/OptimusDBVisual";
 
 const PROJECTS = [
   {
-    id: "prometheus",
+    id: "optimusdb",
     num: "01",
+    status: "AI / Database",
+    statusClass: "",
+    title: "OptimusDB: AI SQL Query Optimizer",
+    desc: "Automated PostgreSQL query optimizer that pairs deterministic EXPLAIN-plan analysis with LLM-driven rewrites (Groq / Mistral / Cerebras), applies UUID-prefixed temporary indexes, benchmarks the rewrite, and cleans up with leak detection. Achieves up to 47.4× speedup on TPC-H SF=1 via composite indexes and correlated-subquery elimination. Safety rails: SQL allowlist parser, cross-join guards, and 8s / 60s statement timeouts.",
+    tags: ["Python", "FastAPI", "PostgreSQL", "LLMs", "Groq", "React", "Vite", "Docker"],
+    featured: true,
+    github: "https://github.com/tanmay-devhub/OptimusDB",
+    Visual: OptimusDBVisual,
+  },
+  {
+    id: "prometheus",
+    num: "02",
     status: "AI / Agentic",
     statusClass: "",
     title: "Prometheus: Autonomous ML Pipeline Builder",
@@ -23,7 +34,7 @@ const PROJECTS = [
   },
   {
     id: "rag-pipeline",
-    num: "02",
+    num: "03",
     status: "AI / Backend",
     statusClass: "",
     title: "GraphRAG Pipeline",
@@ -35,7 +46,7 @@ const PROJECTS = [
   },
   {
     id: "vision-rag",
-    num: "03",
+    num: "04",
     status: "AI / Multimodal",
     statusClass: "",
     title: "VisionRAG: Multimodal RAG System",
@@ -47,7 +58,7 @@ const PROJECTS = [
   },
   {
     id: "browser-isolation",
-    num: "04",
+    num: "05",
     status: "Systems",
     statusClass: "",
     title: "Mini Browser Isolation System",
@@ -58,32 +69,8 @@ const PROJECTS = [
     Visual: BrowserIsolationVisual,
   },
   {
-    id: "mock-interview",
-    num: "05",
-    status: "AI / Full-Stack",
-    statusClass: "",
-    title: "AI Mock Interview App",
-    desc: "Full-stack GenAI interview coach with role-based questions, real-time feedback, and ratings via Gemini 2.5 Flash. Features live transcription, waveform visualization, word count, and timer using the Web Speech API. Protected user history and score analytics on Neon Postgres.",
-    tags: ["Next.js", "TypeScript", "Gemini 2.5 Flash", "Clerk", "Drizzle ORM", "PostgreSQL", "Vercel"],
-    featured: false,
-    github: "https://github.com/tanmay-devhub/AI-Mock-Intervire-App",
-    Visual: MockInterviewVisual,
-  },
-  {
-    id: "video-streaming",
-    num: "06",
-    status: "Full-Stack",
-    statusClass: "wip",
-    title: "StreamVault: Video Streaming Platform",
-    desc: "Cloud-native video platform with FFmpeg HLS pipeline, S3 adaptive streaming (360p / 720p / 1080p), and a pg-boss PostgreSQL job queue. Secured 8+ routes with Clerk JWT and RBAC. Powers AI-driven transcript search via Groq Whisper with tsvector full-text indexing and React heatmap analytics.",
-    tags: ["React", "Node.js", "FFmpeg", "HLS", "AWS S3", "PostgreSQL", "Groq Whisper", "Clerk"],
-    featured: false,
-    github: "https://github.com/tanmay-devhub/streamvault",
-    Visual: VideoStreamVisual,
-  },
-  {
     id: "trust-id",
-    num: "07",
+    num: "06",
     status: "Web3 / Full-Stack",
     statusClass: "research",
     title: "TrustID: Decentralized Identity Verification",
@@ -104,7 +91,7 @@ export default function Projects() {
         <div className="section-marker">// 03 — featured work</div>
         <h2 id="projects-heading" className="section-title">Selected projects.</h2>
         <p className="section-sub">
-          A mix of agentic AI, multimodal systems, distributed infrastructure, Web3, and full-stack products. Each shipped end-to-end.
+          A mix of agentic AI, LLM-driven data tooling, multimodal systems, distributed infrastructure, and Web3. Each shipped end-to-end.
         </p>
         <div className="projects-grid">
           {PROJECTS.map((p) => (

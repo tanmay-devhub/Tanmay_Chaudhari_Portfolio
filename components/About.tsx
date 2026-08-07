@@ -25,11 +25,12 @@ export default function About() {
               <strong>product engineering</strong>. The deeper the stack, the more interested I am.
             </p>
             <p>
-              My recent work spans <strong>autonomous agentic AI</strong> Prometheus, an end-to-end ML pipeline builder
-              powered by LLMs and E2B sandboxes <strong>multimodal RAG</strong> with vision models and graph knowledge stores,{" "}
-              <strong>distributed browser isolation platforms</strong> with Go and Kubernetes, and{" "}
-              <strong>medical imaging pipelines</strong> for neuroscience research achieving 92% accuracy. I care about
-              reliability, observability, and code that holds up in production.
+              My recent work spans <strong>LLM-driven data tooling</strong> OptimusDB, an AI SQL optimizer hitting up to
+              47.4× speedup on TPC-H via composite indexes and correlated-subquery elimination <strong>autonomous
+              agentic AI</strong> with Prometheus, an end-to-end ML pipeline builder powered by LLMs and E2B sandboxes,{" "}
+              <strong>multimodal RAG</strong> with vision models and graph knowledge stores, and{" "}
+              <strong>distributed browser isolation platforms</strong> with Go and Kubernetes. I care about reliability,
+              observability, and code that holds up in production.
             </p>
             <p>
               MS Computer Science from CSUF, where I studied Distributed Systems, Neural Networks, and Software Architecture.
