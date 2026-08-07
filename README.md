@@ -59,9 +59,11 @@ d:\myportfolio\                    ← workspace root
     │   └── globals.css            # All styles oklch theming, dark/light, animations
     ├── components/
     │   ├── Hero.tsx               # Intro section with photo + CTAs
+    │   ├── Ticker.tsx             # Marquee of role/focus tags
+    │   ├── Stats.tsx              # Animated stat counters (IntersectionObserver)
     │   ├── About.tsx              # About + focus areas
     │   ├── Education.tsx          # MS & B.Tech cards
-    │   ├── Projects.tsx           # 7 featured projects (linked to GitHub)
+    │   ├── Projects.tsx           # 6 featured projects (linked to GitHub)
     │   ├── Experience.tsx         # Work experience timeline
     │   ├── Research.tsx           # Published research papers
     │   ├── Skills.tsx             # Tech stack grid

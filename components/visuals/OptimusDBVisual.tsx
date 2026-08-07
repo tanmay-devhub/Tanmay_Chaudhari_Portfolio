@@ -32,7 +32,7 @@ export default function OptimusDBVisual() {
         <text x="12" y="16" fontFamily="var(--font-mono)" fontSize="8" fill="var(--text-faint)">SLOW QUERY</text>
         <text x="12" y="34" fontFamily="var(--font-mono)" fontSize="8" fill="var(--text)">SELECT * FROM orders</text>
         <text x="12" y="46" fontFamily="var(--font-mono)" fontSize="8" fill="var(--text)">JOIN lineitem ON ...</text>
-        <text x="12" y="58" fontFamily="var(--font-mono)" fontSize="8" fill="var(--text-mute)">WHERE date &gt; '2024-01'</text>
+        <text x="12" y="58" fontFamily="var(--font-mono)" fontSize="8" fill="var(--text-mute)">WHERE date &gt; &apos;2024-01&apos;</text>
         <rect x="12" y="70" width="70" height="16" rx="4" fill="var(--bg-elev)" stroke="var(--border)" />
         <text x="20" y="81" fontFamily="var(--font-mono)" fontSize="8" fill="var(--text-faint)">seq scan</text>
         <text x="92" y="82" fontFamily="var(--font-mono)" fontSize="10" fill="var(--text)">4.7s</text>
