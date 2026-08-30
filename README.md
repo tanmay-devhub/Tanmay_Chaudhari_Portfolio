@@ -139,4 +139,4 @@ Push to `main` Vercel auto-deploys on every commit. Add the three `NEXT_PUBLIC_E
 
 ## License
 
-Released under the [MIT License](./LICENSE). Copyright (c) 2026 Tanmay Chaudhari. Feel free to fork the code and adapt the structure — the written content, resume, and personal branding remain the author's.
+Released under the [MIT License](./LICENSE). Copyright (c) 2026 Tanmay Chaudhari. Feel free to fork the code and adapt the structure; the written content, resume, and personal branding remain the author's.

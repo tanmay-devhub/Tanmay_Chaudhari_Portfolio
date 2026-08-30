@@ -13,7 +13,7 @@ export default function Education() {
   return (
     <section id="education" aria-labelledby="edu-heading">
       <div className="container">
-        <div className="section-marker">// 02 — education</div>
+        <div className="section-marker">// 02 · education</div>
         <h2 id="edu-heading" className="section-title">Education.</h2>
         <p className="section-sub">Graduate work focused on systems, AI, and software engineering.</p>
 

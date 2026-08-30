@@ -6,6 +6,11 @@ import RAGVisual from "./visuals/RAGVisual";
 import VisionRAGVisual from "./visuals/VisionRAGVisual";
 import PrometheusVisual from "./visuals/PrometheusVisual";
 import OptimusDBVisual from "./visuals/OptimusDBVisual";
+import RateLimiterVisual from "./visuals/RateLimiterVisual";
+import LocalInferenceVisual from "./visuals/LocalInferenceVisual";
+import FSDPVisual from "./visuals/FSDPVisual";
+
+const GITHUB_PROFILE = "https://github.com/tanmay-devhub";
 
 const PROJECTS = [
   {
@@ -14,68 +19,104 @@ const PROJECTS = [
     status: "AI / Database",
     statusClass: "",
     title: "OptimusDB: AI SQL Query Optimizer",
-    desc: "Automated PostgreSQL query optimizer that pairs deterministic EXPLAIN-plan analysis with LLM-driven rewrites (Groq / Mistral / Cerebras), applies UUID-prefixed temporary indexes, benchmarks the rewrite, and cleans up with leak detection. Achieves up to 47.4× speedup on TPC-H SF=1 via composite indexes and correlated-subquery elimination. Safety rails: SQL allowlist parser, cross-join guards, and 8s / 60s statement timeouts.",
-    tags: ["Python", "FastAPI", "PostgreSQL", "LLMs", "Groq", "React", "Vite", "Docker"],
+    desc: "PostgreSQL optimizer pairing deterministic EXPLAIN-plan analysis with LLM rewrites (Groq / Mistral / Cerebras). Applies UUID-prefixed temp indexes, benchmarks the rewrite, and cleans up with leak detection. Up to 47.4× speedup on TPC-H SF=1 via composite indexes and correlated-subquery elimination.",
+    tags: ["Python", "FastAPI", "PostgreSQL", "LLMs", "Groq", "Docker"],
     featured: true,
     github: "https://github.com/tanmay-devhub/OptimusDB",
     Visual: OptimusDBVisual,
   },
   {
-    id: "prometheus",
+    id: "rate-limiter",
     num: "02",
+    status: "Distributed Systems",
+    statusClass: "",
+    title: "Distributed Rate Limiter Service",
+    desc: "Go + gRPC rate limiter sustaining 25K RPS at 6.8ms p99 across a 3-node Redis-backed cluster. Token-bucket and sliding-window logic runs as atomic Redis Lua (<1ms) to eliminate races across 500 goroutines. Consistent hashing plus a per-node LRU cache cuts Redis round-trips by 60%, with a graceful fallback mode when the cluster is degraded.",
+    tags: ["Go", "gRPC", "Redis", "Redis Lua", "Consistent Hashing", "LRU Cache", "Concurrency"],
+    featured: true,
+    github: GITHUB_PROFILE,
+    Visual: RateLimiterVisual,
+  },
+  {
+    id: "local-inference",
+    num: "03",
+    status: "AI / Multimodal",
+    statusClass: "",
+    title: "Local Multimodal Inference Platform",
+    desc: "Privacy-first desktop runtime that runs 143+ HuggingFace model families locally via an Electron + React + Python stack. Warm-model caching, isolated Python envs, and NDJSON IPC over stdin/stdout keep model swap latency under 2 seconds. Exposes an OpenAI-compatible API across 10+ endpoints plus an MCP server so agents can plug straight in.",
+    tags: ["Electron", "React", "Python", "HuggingFace", "OpenAI API", "MCP", "IPC"],
+    featured: true,
+    github: GITHUB_PROFILE,
+    Visual: LocalInferenceVisual,
+  },
+  {
+    id: "fsdp-training",
+    num: "04",
+    status: "ML Systems / GPU",
+    statusClass: "",
+    title: "Distributed Training of Llama-3.2-3B with FSDP",
+    desc: "Scaled Llama-3.2-3B training to 4 GPUs at 85% efficiency over a single-GPU baseline using PyTorch FSDP full-shard. Gradient checkpointing, bf16, and FSDP activation offload cut peak GPU memory by 40% versus DDP. Profiled NCCL collectives to isolate all-reduce as the scaling limiter (30% of step time).",
+    tags: ["PyTorch", "FSDP", "CUDA", "NCCL", "bf16", "Distributed Training", "Llama"],
+    featured: true,
+    github: GITHUB_PROFILE,
+    Visual: FSDPVisual,
+  },
+  {
+    id: "prometheus",
+    num: "05",
     status: "AI / Agentic",
     statusClass: "",
     title: "Prometheus: Autonomous ML Pipeline Builder",
-    desc: "Agentic system where users describe an ML problem in plain English, upload a CSV, and the system autonomously designs pipelines, generates and executes code in E2B sandboxes, debugs failures through a closed retry loop, and produces a deployable FastAPI endpoint with SHAP explanations.",
+    desc: "Agentic system: describe an ML problem in plain English, upload a CSV, and it autonomously designs pipelines, generates and runs code in E2B sandboxes, self-debugs through a closed retry loop, and ships a deployable FastAPI endpoint with SHAP explanations.",
     tags: ["Python", "LangChain", "OpenAI", "E2B", "FastAPI", "Scikit-learn", "SHAP"],
-    featured: true,
+    featured: false,
     github: "https://github.com/tanmay-devhub/Prometheus-Autonomous-ML-pipeline-builder",
     Visual: PrometheusVisual,
   },
   {
+    id: "browser-isolation",
+    num: "06",
+    status: "Systems",
+    statusClass: "",
+    title: "Mini Browser Isolation System",
+    desc: "Distributed remote-browser platform: Docker-isolated Chromium sessions, Go orchestrator with CDP input forwarding, WebRTC streaming with WebSocket fallback, Kubernetes HPA autoscaling, coturn STUN/TURN relay, and Prometheus + Grafana telemetry.",
+    tags: ["Go", "Docker", "Chromium", "WebRTC", "Kubernetes", "Prometheus"],
+    featured: false,
+    github: "https://github.com/tanmay-devhub/Mini-Browser-Isolation",
+    Visual: BrowserIsolationVisual,
+  },
+  {
     id: "rag-pipeline",
-    num: "03",
+    num: "07",
     status: "AI / Backend",
     statusClass: "",
     title: "GraphRAG Pipeline",
-    desc: "Graph-based Retrieval-Augmented Generation pipeline using a knowledge graph store instead of vector databases. Models entities and relationships as graph nodes and edges, enabling multi-hop traversal and structured context retrieval for grounded, relationship-aware LLM responses.",
-    tags: ["Python", "LLMs", "Knowledge Graph", "Graph Store", "RAG", "LangChain", "Neo4j"],
+    desc: "Graph-based RAG using a knowledge graph store instead of vector DBs. Models entities and relationships as nodes and edges, enabling multi-hop traversal and structured context retrieval for grounded, relationship-aware LLM responses.",
+    tags: ["Python", "LLMs", "Knowledge Graph", "RAG", "LangChain", "Neo4j"],
     featured: false,
     github: "https://github.com/tanmay-devhub/RAG",
     Visual: RAGVisual,
   },
   {
     id: "vision-rag",
-    num: "04",
+    num: "08",
     status: "AI / Multimodal",
     statusClass: "",
     title: "VisionRAG: Multimodal RAG System",
-    desc: "Multimodal RAG pipeline combining a vision model with ChromaDB and cross-encoder reranking to enable semantic search and reasoning over image-heavy document corpora. Upload images, ask natural-language questions, and get answers grounded in what the vision model sees.",
-    tags: ["Python", "Vision Model", "ChromaDB", "Cross-Encoder", "RAG", "Embeddings", "LLMs"],
+    desc: "Multimodal RAG combining a vision model with ChromaDB and cross-encoder reranking for semantic search over image-heavy corpora. Upload images, ask natural-language questions, get answers grounded in what the model sees.",
+    tags: ["Python", "Vision Model", "ChromaDB", "Cross-Encoder", "RAG", "Embeddings"],
     featured: false,
     github: "https://github.com/tanmay-devhub/VisionRAG",
     Visual: VisionRAGVisual,
   },
   {
-    id: "browser-isolation",
-    num: "05",
-    status: "Systems",
-    statusClass: "",
-    title: "Mini Browser Isolation System",
-    desc: "Distributed remote-browser platform Docker-isolated Chromium sessions, Go orchestrator with CDP input forwarding, WebRTC streaming with WebSocket fallback, Kubernetes HPA autoscaling, coturn STUN/TURN relay, Prometheus + Grafana telemetry, and Playwright E2E coverage.",
-    tags: ["Go", "Docker", "Chromium", "WebRTC", "Kubernetes", "Prometheus", "Grafana", "Playwright"],
-    featured: false,
-    github: "https://github.com/tanmay-devhub/Mini-Browser-Isolation",
-    Visual: BrowserIsolationVisual,
-  },
-  {
     id: "trust-id",
-    num: "06",
+    num: "09",
     status: "Web3 / Full-Stack",
     statusClass: "research",
     title: "TrustID: Decentralized Identity Verification",
-    desc: "Blockchain-based identity and resume verification platform on Ethereum Solidity smart contracts handle multi-role workflows between Applicants, Employers, and Institutions. Resumes stored on IPFS via Pinata with MetaMask wallet auth and dual-ledger sync across the blockchain and MongoDB.",
-    tags: ["Solidity", "Ethereum", "React", "Node.js", "MongoDB", "IPFS", "Pinata", "Web3.js", "MetaMask"],
+    desc: "Blockchain identity and resume verification on Ethereum. Solidity contracts handle multi-role workflows between Applicants, Employers, and Institutions; resumes live on IPFS via Pinata with MetaMask wallet auth and dual-ledger sync to MongoDB.",
+    tags: ["Solidity", "Ethereum", "React", "Node.js", "IPFS", "Web3.js"],
     featured: false,
     github: "https://github.com/tanmay-devhub/Trust-ID",
     Visual: TrustIDVisual,
@@ -88,10 +129,10 @@ export default function Projects() {
   return (
     <section id="projects" aria-labelledby="projects-heading">
       <div className="container">
-        <div className="section-marker">// 03 — featured work</div>
+        <div className="section-marker">// 03 · featured work</div>
         <h2 id="projects-heading" className="section-title">Selected projects.</h2>
         <p className="section-sub">
-          A mix of agentic AI, LLM-driven data tooling, multimodal systems, distributed infrastructure, and Web3. Each shipped end-to-end.
+          A mix of distributed systems, ML infrastructure, agentic AI, multimodal RAG, and full-stack Web3. Each shipped end-to-end.
         </p>
         <div className="projects-grid">
           {PROJECTS.map((p) => (

@@ -4,7 +4,7 @@ import { GeistMono } from "geist/font/mono";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Tanmay Chaudhari — AI & Software Engineer",
+  title: "Tanmay Chaudhari · AI & Software Engineer",
   description:
     "Tanmay Chaudhari is a Software Engineer specializing in AI systems, backend infrastructure, and full-stack products. MS Computer Science, Cal State Fullerton '26.",
   keywords: [
@@ -30,14 +30,14 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_US",
     url: "https://tanmaychaudhari.vercel.app",
-    title: "Tanmay Chaudhari — AI & Software Engineer",
+    title: "Tanmay Chaudhari · AI & Software Engineer",
     description:
       "Building production-grade AI applications and distributed backend infrastructure. MS CS, CSUF '26.",
     siteName: "Tanmay Chaudhari Portfolio",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Tanmay Chaudhari — AI & Software Engineer",
+    title: "Tanmay Chaudhari · AI & Software Engineer",
     description:
       "Building production-grade AI applications and distributed backend infrastructure. MS CS, CSUF '26.",
   },

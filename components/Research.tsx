@@ -29,7 +29,7 @@ export default function Research() {
   return (
     <section id="research" aria-labelledby="research-heading">
       <div className="container">
-        <div className="section-marker">// 05 — research</div>
+        <div className="section-marker">// 05 · research</div>
         <h2 id="research-heading" className="section-title">Research.</h2>
         <p className="section-sub">
           Peer-reviewed ML research on medical imaging and deep learning for early disease detection.

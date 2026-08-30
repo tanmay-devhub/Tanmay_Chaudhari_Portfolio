@@ -51,7 +51,7 @@ export default function Contact({ onToast }: ContactProps) {
         },
         { publicKey: process.env.NEXT_PUBLIC_EMAILJS_PUBLIC_KEY! }
       );
-      onToast("Message sent — thanks for reaching out!");
+      onToast("Message sent. Thanks for reaching out!");
       setName("");
       setEmail("");
       setMessage("");
@@ -67,7 +67,7 @@ export default function Contact({ onToast }: ContactProps) {
   return (
     <section id="contact" aria-labelledby="contact-heading">
       <div className="container">
-        <div className="section-marker">// 07 — contact</div>
+        <div className="section-marker">// 07 · contact</div>
         <div className="cf-wrapper">
           <div className="cf-card">
             <h2 id="contact-heading" className="cf-title">Get In Touch</h2>

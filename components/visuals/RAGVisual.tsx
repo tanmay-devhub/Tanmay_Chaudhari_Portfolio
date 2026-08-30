@@ -21,7 +21,7 @@ export default function RAGVisual() {
       {/* Arrow query → graph */}
       <line x1="150" y1="127" x2="188" y2="127" stroke="var(--accent)" strokeWidth="1.5" markerEnd="url(#rag-arrow)" />
 
-      {/* Graph store — nodes and edges */}
+      {/* Graph store: nodes and edges */}
       <g transform="translate(192, 50)">
         <rect width="210" height="160" rx="8" fill="var(--bg-card)" stroke="var(--accent)" strokeOpacity="0.5" />
         <text x="10" y="16" fontFamily="var(--font-mono)" fontSize="8" fill="var(--accent)">GRAPH STORE</text>

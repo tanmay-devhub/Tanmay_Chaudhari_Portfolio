@@ -25,7 +25,7 @@ export default function ResumeModal({ onClose }: ResumeModalProps) {
         <div className="resume-modal-header">
           <div className="resume-modal-title">
             <span className="dot" aria-hidden="true" />
-            Tanmay Chaudhari — Resume
+            Tanmay Chaudhari · Resume
           </div>
           <div className="resume-modal-actions">
             <a

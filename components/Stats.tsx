@@ -2,9 +2,9 @@
 import { useState, useEffect, useRef } from "react";
 
 const STATS = [
-  { value: 7, suffix: "+", label: "Projects Shipped" },
-  { value: 9, suffix: "", label: "Languages" },
-  { value: 92, suffix: "%", label: "Research Accuracy" },
+  { value: 9, suffix: "+", label: "Projects Shipped" },
+  { value: 25, suffix: "K RPS", label: "Rate Limiter Throughput" },
+  { value: 85, suffix: "%", label: "FSDP Scaling Efficiency" },
   { value: 2, suffix: "", label: "Published Papers" },
 ];
 

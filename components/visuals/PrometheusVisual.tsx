@@ -34,7 +34,7 @@ export default function PrometheusVisual() {
 
       {/* Title */}
       <text x="20" y="30" fontFamily="var(--font-mono)" fontSize="10" fill="var(--accent)">
-        PROMETHEUS — AUTONOMOUS ML PIPELINE
+        PROMETHEUS · AUTONOMOUS ML PIPELINE
       </text>
 
       {/* Pipeline steps */}

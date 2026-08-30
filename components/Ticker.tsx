@@ -2,10 +2,10 @@ import { IconSpark } from "./Icons";
 
 const ITEMS = [
   "Open to New Grad SWE roles",
-  "AI / LLM Systems",
-  "Backend Engineering",
   "Distributed Systems",
-  "Full-Stack Engineering",
+  "LLM Training & Inference",
+  "Backend Engineering",
+  "AI / Agentic Systems",
   "Cloud Infrastructure",
   "Available May 2026",
 ];

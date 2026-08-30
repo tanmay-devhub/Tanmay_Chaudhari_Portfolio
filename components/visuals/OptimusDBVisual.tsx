@@ -23,7 +23,7 @@ export default function OptimusDBVisual() {
 
       {/* Title */}
       <text x="20" y="26" fontFamily="var(--font-mono)" fontSize="10" fill="var(--accent)">
-        OPTIMUSDB — AI SQL QUERY OPTIMIZER
+        OPTIMUSDB · AI SQL QUERY OPTIMIZER
       </text>
 
       {/* Slow query card */}

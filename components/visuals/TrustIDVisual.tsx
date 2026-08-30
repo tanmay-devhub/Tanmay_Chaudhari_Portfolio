@@ -91,7 +91,7 @@ export default function TrustIDVisual() {
         );
       })}
 
-      {/* role cards — right side */}
+      {/* role cards on right side */}
       {ROLES.map((r, i) => {
         const active = tick === i % 3;
         return (
