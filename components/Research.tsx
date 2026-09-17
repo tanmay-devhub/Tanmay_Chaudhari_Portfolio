@@ -2,26 +2,26 @@ import { IconExternalLink } from "./Icons";
 
 const RESEARCH = [
   {
-    title: "Early Detection of Parkinson's Disease using 3D MRI Images",
-    period: "Jan 2022 – May 2023",
+    title: "Fault-Tolerant and Secure Agentic AI Workflows in Distributed Cloud Systems",
+    period: "Jan 2026 – Apr 2026",
     description:
-      "Built a 3D CNN model for early Parkinson's Disease detection trained on PPMI clinical MRI scans with HPC multi-GPU infrastructure. Engineered a full preprocessing pipeline covering N4 bias correction, skull stripping, image registration, and normalization.",
+      "Engineered a checkpointed multi-agent testbed with idempotent retries and capability-scoped controls, measuring recovery latency through fault injection across distributed cloud workflows.",
     paper:
-      "Enhancing Parkinson's Disease Diagnosis through Deep Learning-Based Classification of 3D MRI Images",
-    tags: ["PyTorch", "3D CNN", "SimpleITK", "HPC Multi-GPU", "PPMI Dataset", "Deep Learning"],
-    highlight: "92%",
-    highlightLabel: "classification accuracy",
+      "Reliable and Secure Tool-Using AI Agents through Stateful Orchestration and Failure Recovery",
+    tags: ["Multi-Agent Systems", "Fault Tolerance", "Checkpointing", "Tool-Using Agents", "Distributed Systems"],
+    highlight: "2026",
+    highlightLabel: "active research",
   },
   {
-    title: "A Comprehensive Survey on Parkinson's Disease Detection",
-    period: "Aug 2023 – Dec 2023",
+    title: "Early Detection of Parkinson's Disease using 3D MRI Images",
+    period: "Feb 2023 – May 2023",
     description:
-      "Reviewed 2D/3D MRI deep learning approaches for early PD detection across 50+ papers, covering preprocessing pipelines, model architecture trends, performance benchmarks, and open research gaps in the field.",
+      "Trained a 3D CNN on PPMI MRI using subject-level splits and multi-GPU execution to prevent patient leakage, cutting runtime 90% and achieving 92% accuracy on early-stage classification.",
     paper:
-      "A Comprehensive Survey on Parkinson's Disease Detection: Deep Learning, Medical Imaging, and Pre-Processing",
-    tags: ["Medical Imaging", "Deep Learning Survey", "2D/3D MRI", "Preprocessing", "Research"],
-    highlight: "2",
-    highlightLabel: "peer-reviewed papers",
+      "Enhancing Parkinson's Disease Diagnosis through Deep Learning-Based Classification of 3D MRI Images",
+    tags: ["PyTorch", "3D CNN", "PPMI Dataset", "Multi-GPU", "Subject-Level Splits", "Medical Imaging"],
+    highlight: "92%",
+    highlightLabel: "classification accuracy",
   },
 ];
 
@@ -32,7 +32,7 @@ export default function Research() {
         <div className="section-marker">// 05 · research</div>
         <h2 id="research-heading" className="section-title">Research.</h2>
         <p className="section-sub">
-          Peer-reviewed ML research on medical imaging and deep learning for early disease detection.
+          Applied research on reliable agentic AI systems and deep learning for medical imaging.
         </p>
 
         <div className="research-grid">

@@ -14,6 +14,7 @@ import Footer from "@/components/Footer";
 import CommandPalette from "@/components/CommandPalette";
 import ResumeModal from "@/components/ResumeModal";
 import FloatingCompanion from "@/components/FloatingCompanion";
+import Constellation from "@/components/Constellation";
 import { IconCheck } from "@/components/Icons";
 
 export default function Page() {
@@ -114,6 +115,8 @@ export default function Page() {
 
   return (
     <>
+      <Constellation />
+
       {/* scroll progress bar */}
       <div
         className="scroll-progress"

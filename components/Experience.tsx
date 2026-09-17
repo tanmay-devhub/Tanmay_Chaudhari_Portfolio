@@ -1,27 +1,39 @@
 const EXPERIENCE = [
   {
+    company: "LogicLitz",
+    role: "AI Engineer Intern",
+    location: "Remote",
+    period: "Jun 2025 – Aug 2025",
+    bullets: [
+      "Integrated ICP-weighted link scoring into Playwright workflows to compile prospect dossiers, cutting research time by 70%.",
+      "Engineered an error-based recovery router to normalize, re-extract or flag dossier fields, cutting extraction failures by 90%.",
+      "Created custom Runnable transforms to map dossier evidence into slide schemas and assemble account-specific pitch decks.",
+    ],
+    tags: ["LangChain", "Playwright", "Python", "LLM Agents", "Runnables", "Prompt Engineering"],
+  },
+  {
     company: "Techy Birds",
-    role: "Web Development Intern",
+    role: "Software Development Engineer Intern",
     location: "Gujarat, India",
     period: "Jan 2024 – May 2024",
     bullets: [
-      "Engineered a RESTful portfolio platform using CodeIgniter MVC, React, MySQL, JavaScript, and Bootstrap.",
-      "Accelerated page load speed by 30% by optimizing Redis caching, CDN delivery, SQL queries, and async AJAX.",
-      "Shipped secure cloud releases using Docker, AWS EC2/RDS/S3, GitHub CI/CD, JWT, and HTTPS.",
+      "Developed a React/Python AI portfolio assistant, structuring project content into context-preserving retrieval records.",
+      "Connected those records to semantic search and grounded prompts, then cut API latency by 30% with async processing.",
+      "Established GitHub Actions release gates to test retrieval and API behavior before deploying Docker builds to AWS.",
     ],
-    tags: ["CodeIgniter", "React", "MySQL", "Redis", "Docker", "AWS EC2/S3", "GitHub CI/CD", "JWT"],
+    tags: ["React", "Python", "Semantic Search", "GitHub Actions", "Docker", "AWS"],
   },
   {
     company: "UniQual iTech",
-    role: "Android Development Intern",
+    role: "Software Development Engineer Intern",
     location: "Gujarat, India",
     period: "Jun 2023 – Jul 2023",
     bullets: [
-      "Developed an Item List app with <200ms CRUD operations using Java, Android Studio, RecyclerView, and ViewModel.",
-      "Boosted scroll performance by 40% across 100+ items with RecyclerView diffing, lazy loading, and multithreading.",
-      "Reduced memory usage by 20% with reliable offline storage via Room DB and SharedPreferences.",
+      "Delivered an Android product-catalog app with a Room-backed interaction log, capturing views and saves for personalization.",
+      "Designed feature encoding and TensorFlow Lite score filtering to convert those interactions into product recommendations.",
+      "Implemented recency-weighted preference updates to rerank those recommendations as users browsing interests changed.",
     ],
-    tags: ["Java", "Android Studio", "RecyclerView", "Room DB", "MVVM", "SharedPreferences"],
+    tags: ["Java", "Android Studio", "Room DB", "TensorFlow Lite", "Recommendations"],
   },
 ];
 
@@ -32,7 +44,7 @@ export default function Experience() {
         <div className="section-marker">// 04 · experience</div>
         <h2 id="exp-heading" className="section-title">Where I&apos;ve worked.</h2>
         <p className="section-sub">
-          Industry experience building web platforms and mobile apps shipping production code from day one.
+          Industry experience building AI agents, web platforms, and mobile apps shipping production code from day one.
         </p>
 
         <div className="exp-grid">

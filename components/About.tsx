@@ -37,8 +37,10 @@ export default function About() {
               Kubernetes. I care about reliability, observability, and code that holds up in production.
             </p>
             <p>
-              MS Computer Science from CSUF, where I studied Distributed Systems, Neural Networks, and Software Architecture.
-              I ship side projects, dig into systems design, and stay current with the fast-moving AI tooling landscape.
+              MS Computer Science at CSUF (May &apos;26), concentrating in Intelligent Data Infrastructure &amp; Systems Optimization.
+              Coursework in Advanced Algorithms, Web Back-End Engineering, and Software Architecture. Current research is on
+              reliable and secure tool-using AI agents through stateful orchestration and failure recovery. I ship side
+              projects, dig into systems design, and stay current with the fast-moving AI tooling landscape.
             </p>
           </div>
           <div className="about-card">

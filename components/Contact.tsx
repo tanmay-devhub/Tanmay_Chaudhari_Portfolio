@@ -4,10 +4,17 @@ import emailjs from "@emailjs/browser";
 import {
   IconGithub,
   IconLinkedin,
+  IconMail,
   IconSend,
 } from "./Icons";
 
 const SOCIALS = [
+  {
+    label: "Email tanmay_2106@csu.fullerton.edu",
+    href: "mailto:tanmay_2106@csu.fullerton.edu",
+    Icon: IconMail,
+    external: false,
+  },
   {
     label: "GitHub",
     href: "https://github.com/tanmay-devhub",
