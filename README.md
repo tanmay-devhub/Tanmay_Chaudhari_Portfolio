@@ -23,7 +23,7 @@ The site uses an editorial, engineering-notebook style called **Field Notes**:
 - **Framework:** Next.js 15 (App Router, Turbopack)
 - **Language:** TypeScript (strict)
 - **Styling:** hand-written CSS in `app/globals.css` (CSS custom properties, oklch colors). Tailwind is installed but barely used.
-- **Fonts:** `next/font/google`, with Instrument Serif, Inter and JetBrains Mono
+- **Fonts:** Instrument Serif, Inter and JetBrains Mono, self-hosted with `next/font/local` from `@fontsource` packages, so builds never need to reach Google Fonts
 - **Motion:** Lenis smooth scroll, IntersectionObserver reveals, line-mask word reveals on headings, hand-drawn SVG underlines
 - **Contact:** EmailJS (`@emailjs/browser` v4)
 - **Deployment:** Vercel
