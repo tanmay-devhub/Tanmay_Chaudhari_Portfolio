@@ -1,6 +1,7 @@
 "use client";
 import { useState } from "react";
 import emailjs from "@emailjs/browser";
+import Reveal from "./Reveal";
 import {
   IconGithub,
   IconLinkedin,
@@ -74,11 +75,16 @@ export default function Contact({ onToast }: ContactProps) {
   return (
     <section id="contact" aria-labelledby="contact-heading">
       <div className="container">
-        <div className="section-marker">// 07 · contact</div>
+        <div className="contact-head">
+          <div className="section-marker"><Reveal text="Contact · 07" /></div>
+          <h2 id="contact-heading">
+            <Reveal text="Let's build" /><br />
+            <Reveal text="something" startDelay={150} />{" "}
+            <span className="accent"><Reveal text="great." startDelay={300} /></span>
+          </h2>
+        </div>
         <div className="cf-wrapper">
           <div className="cf-card">
-            <h2 id="contact-heading" className="cf-title">Get In Touch</h2>
-
             <form onSubmit={handleSubmit} noValidate>
               <div className="cf-group">
                 <label className="cf-label" htmlFor="cf-name">Name *</label>

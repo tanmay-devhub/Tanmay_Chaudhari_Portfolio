@@ -1,11 +1,12 @@
 "use client";
 import { useState, useEffect, useRef } from "react";
+import Reveal from "./Reveal";
 
 const STATS = [
   { value: 9, suffix: "+", label: "Projects Shipped" },
   { value: 25, suffix: "K RPS", label: "Rate Limiter Throughput" },
   { value: 85, suffix: "%", label: "FSDP Scaling Efficiency" },
-  { value: 2, suffix: "", label: "Published Papers" },
+  { value: 2, suffix: "+", label: "Research Works" },
 ];
 
 function Counter({
@@ -70,7 +71,7 @@ export default function Stats() {
         {STATS.map((s, i) => (
           <div className="stat-item" key={s.label} style={{ transitionDelay: `${i * 0.1}s` }}>
             <Counter target={s.value} suffix={s.suffix} running={started} />
-            <span className="stat-label">{s.label}</span>
+            <span className="stat-label"><Reveal text={s.label} /></span>
           </div>
         ))}
       </div>

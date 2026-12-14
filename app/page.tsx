@@ -10,11 +10,16 @@ import Research from "@/components/Research";
 import Skills from "@/components/Skills";
 import Education from "@/components/Education";
 import Contact from "@/components/Contact";
+import Ticker from "@/components/Ticker";
+import Stats from "@/components/Stats";
 import Footer from "@/components/Footer";
 import CommandPalette from "@/components/CommandPalette";
 import ResumeModal from "@/components/ResumeModal";
 import FloatingCompanion from "@/components/FloatingCompanion";
-import Constellation from "@/components/Constellation";
+import Aurora from "@/components/Aurora";
+import Preloader from "@/components/Preloader";
+import Cursor from "@/components/Cursor";
+import SmoothScroll from "@/components/SmoothScroll";
 import { IconCheck } from "@/components/Icons";
 
 export default function Page() {
@@ -115,7 +120,11 @@ export default function Page() {
 
   return (
     <>
-      <Constellation />
+      <Preloader />
+      <SmoothScroll />
+      <Aurora />
+      <Cursor />
+      <div className="grain-overlay" aria-hidden="true" />
 
       {/* scroll progress bar */}
       <div
@@ -136,10 +145,12 @@ export default function Page() {
 
       <main>
         <Hero onContactClick={scrollToContact} onResumeClick={() => setResumeOpen(true)} />
+        <Ticker />
+        <Stats />
         <About />
         <Education />
-        <Projects />
         <Experience />
+        <Projects />
         <Research />
         <Skills />
         <Contact onToast={showToast} />

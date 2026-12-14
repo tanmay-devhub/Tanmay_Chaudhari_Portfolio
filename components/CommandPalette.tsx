@@ -31,8 +31,8 @@ type Item = SectionItem | LinkItem;
 const SECTIONS: SectionItem[] = [
   { kind: "section", id: "about", label: "About", num: "01" },
   { kind: "section", id: "education", label: "Education", num: "02" },
-  { kind: "section", id: "projects", label: "Projects", num: "03" },
-  { kind: "section", id: "experience", label: "Experience", num: "04" },
+  { kind: "section", id: "experience", label: "Experience", num: "03" },
+  { kind: "section", id: "projects", label: "Projects", num: "04" },
   { kind: "section", id: "research", label: "Research", num: "05" },
   { kind: "section", id: "skills", label: "Skills", num: "06" },
   { kind: "section", id: "contact", label: "Contact", num: "07" },

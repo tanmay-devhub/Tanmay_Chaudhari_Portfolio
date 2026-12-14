@@ -1,3 +1,7 @@
+import Image from "next/image";
+import Reveal from "./Reveal";
+import Underline from "./Underline";
+
 const FOCUS = [
   "Distributed systems & high-throughput services",
   "LLM training & inference infrastructure (FSDP, vLLM, CUDA)",
@@ -12,19 +16,37 @@ export default function About() {
   return (
     <section id="about" aria-labelledby="about-heading">
       <div className="container">
-        <div className="section-marker">// 01 · about</div>
-        <h2 id="about-heading" className="section-title">
-          Building at the intersection of<br />
-          AI, infra, and product.
-        </h2>
-        <p className="section-sub">A short story about what I work on and what I care about.</p>
-        <div className="about-grid">
+        <div className="sec-head">
+          <span className="sec-num" aria-hidden="true">01</span>
+          <div className="sec-head-text">
+            <div className="section-marker"><Reveal text="About" /></div>
+            <h2 id="about-heading" className="section-title">
+              <Reveal text="Building at the intersection of" /><br />
+              <Reveal text="AI, infra, and" from={5} />{" "}
+              <Underline delay={900}><Reveal text="product." from={8} /></Underline>
+            </h2>
+            <p className="section-sub">A short story about what I work on and what I care about.</p>
+          </div>
+        </div>
+        <div className="about-body">
+          <div className="about-photo">
+            <Image
+              src="/me.jpg"
+              alt="Tanmay Chaudhari"
+              fill
+              sizes="(max-width: 1080px) 360px, 220px"
+              className="about-photo-img"
+            />
+          </div>
+          <div className="about-main">
+        <p className="about-lead">
+          I&apos;m a builder at heart, drawn to problems that sit at the intersection of{" "}
+          <span className="accent">AI systems</span>,{" "}
+          <span className="accent-2">backend infrastructure</span>, and{" "}
+          <span className="accent">product engineering</span>. The deeper the stack, the more interested I am.
+        </p>
+        <div className="about-cols">
           <div className="about-prose">
-            <p>
-              I&apos;m a builder at heart. I gravitate toward problems that sit at the intersection of{" "}
-              <strong>AI systems</strong>, <strong>backend infrastructure</strong>, and{" "}
-              <strong>product engineering</strong>. The deeper the stack, the more interested I am.
-            </p>
             <p>
               My recent work spans <strong>distributed systems</strong>, like a Go + gRPC rate limiter sustaining 25K RPS
               at 6.8ms p99 across a 3-node Redis cluster; <strong>LLM training infrastructure</strong>, scaling
@@ -43,13 +65,17 @@ export default function About() {
               projects, dig into systems design, and stay current with the fast-moving AI tooling landscape.
             </p>
           </div>
-          <div className="about-card">
-            <h4>// focus areas</h4>
-            <ul className="focus-list" aria-label="Focus areas">
-              {FOCUS.map((f) => (
-                <li key={f}>{f}</li>
-              ))}
-            </ul>
+          <div className="about-aside">
+            <div className="about-card">
+              <h4>Focus Areas</h4>
+              <ul className="focus-list" aria-label="Focus areas">
+                {FOCUS.map((f) => (
+                  <li key={f}>{f}</li>
+                ))}
+              </ul>
+            </div>
+          </div>
+        </div>
           </div>
         </div>
       </div>

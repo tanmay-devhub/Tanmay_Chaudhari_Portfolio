@@ -1,3 +1,4 @@
+import Reveal from "./Reveal";
 import { IconExternalLink } from "./Icons";
 
 const RESEARCH = [
@@ -29,34 +30,37 @@ export default function Research() {
   return (
     <section id="research" aria-labelledby="research-heading">
       <div className="container">
-        <div className="section-marker">// 05 · research</div>
-        <h2 id="research-heading" className="section-title">Research.</h2>
-        <p className="section-sub">
-          Applied research on reliable agentic AI systems and deep learning for medical imaging.
-        </p>
+        <div className="sec-head">
+          <span className="sec-num" aria-hidden="true">05</span>
+          <div className="sec-head-text">
+            <div className="section-marker"><Reveal text="Research" /></div>
+            <h2 id="research-heading" className="section-title"><Reveal text="Research." /></h2>
+            <p className="section-sub">
+              Applied research on reliable agentic AI systems and deep learning for medical imaging.
+            </p>
+          </div>
+        </div>
 
         <div className="research-grid">
           {RESEARCH.map((r) => (
             <article key={r.title} className="research-card">
-              <div>
-                <h3 className="research-title">{r.title}</h3>
-                <p className="research-desc">{r.description}</p>
-                <div className="research-paper">
-                  <IconExternalLink />
-                  &nbsp;&nbsp;{r.paper}
-                </div>
-                <div className="tag-row" role="list" aria-label="Research tags">
-                  {r.tags.map((t) => (
-                    <span className="tag" key={t} role="listitem">{t}</span>
-                  ))}
+              <div className="research-top">
+                <span className="research-period">{r.period}</span>
+                <div>
+                  <span className="research-highlight"><Reveal text={r.highlight} /></span>
+                  <span className="research-highlight-label">{r.highlightLabel}</span>
                 </div>
               </div>
-              <div style={{ textAlign: "right", flexShrink: 0 }}>
-                <span className="research-highlight">{r.highlight}</span>
-                <span className="research-highlight-label">{r.highlightLabel}</span>
-                <div className="edu-date" style={{ marginTop: 12, display: "inline-block" }}>
-                  {r.period}
-                </div>
+              <h3 className="research-title"><Reveal text={r.title} /></h3>
+              <p className="research-desc">{r.description}</p>
+              <div className="research-paper">
+                <IconExternalLink />
+                &nbsp;&nbsp;{r.paper}
+              </div>
+              <div className="tag-row" role="list" aria-label="Research tags">
+                {r.tags.map((t) => (
+                  <span className="tag" key={t} role="listitem">{t}</span>
+                ))}
               </div>
             </article>
           ))}

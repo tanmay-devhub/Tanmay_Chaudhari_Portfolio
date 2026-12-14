@@ -1,8 +1,22 @@
+import Reveal from "./Reveal";
+
 const EXPERIENCE = [
+  {
+    company: "AfterQuery Experts",
+    role: "AI Software Engineer",
+    location: "Remote, United States",
+    period: "Nov 2026 – Present",
+    bullets: [
+      "Authored Python reference patches for paper methods, then built deterministic exact-count graders, identical across 5 reruns.",
+      "Hardened untrusted-code grading with an audit-hook sandbox, blocking 26/26 adversarial file, network and process attacks.",
+      "Calibrated pass thresholds on baselines, then ran blind trials of 5 solvers on unseen workloads to validate solver differentiation.",
+    ],
+    tags: ["Python", "AI Evaluation", "Sandboxing", "Deterministic Grading", "Benchmarking", "Security"],
+  },
   {
     company: "LogicLitz",
     role: "AI Engineer Intern",
-    location: "Remote",
+    location: "Remote, United States",
     period: "Jun 2025 – Aug 2025",
     bullets: [
       "Integrated ICP-weighted link scoring into Playwright workflows to compile prospect dossiers, cutting research time by 70%.",
@@ -41,31 +55,35 @@ export default function Experience() {
   return (
     <section id="experience" aria-labelledby="exp-heading">
       <div className="container">
-        <div className="section-marker">// 04 · experience</div>
-        <h2 id="exp-heading" className="section-title">Where I&apos;ve worked.</h2>
-        <p className="section-sub">
-          Industry experience building AI agents, web platforms, and mobile apps shipping production code from day one.
-        </p>
+        <div className="sec-head">
+          <span className="sec-num" aria-hidden="true">03</span>
+          <div className="sec-head-text">
+            <div className="section-marker"><Reveal text="Experience" /></div>
+            <h2 id="exp-heading" className="section-title"><Reveal text="Where I've worked." /></h2>
+            <p className="section-sub">
+              Industry experience building AI evaluation systems, AI agents, web platforms, and mobile apps, shipping production code from day one.
+            </p>
+          </div>
+        </div>
 
-        <div className="exp-grid">
+        <div className="exp-timeline">
           {EXPERIENCE.map((job) => (
-            <article key={job.company} className="exp-card">
-              <div className="exp-card-body">
-                <h3 className="exp-company">{job.company}</h3>
-                <p className="exp-role">{job.role}</p>
-                <p className="exp-location">{job.location}</p>
-                <ul className="exp-bullets" aria-label={`Responsibilities at ${job.company}`}>
-                  {job.bullets.map((b) => (
-                    <li key={b}>{b}</li>
-                  ))}
-                </ul>
-                <div className="tag-row" role="list" aria-label="Technologies used">
-                  {job.tags.map((t) => (
-                    <span className="tag" key={t} role="listitem">{t}</span>
-                  ))}
-                </div>
+            <article key={job.company} className="exp-item">
+              <p className="exp-period"><Reveal text={job.period} /></p>
+              <h3 className="exp-company"><Reveal text={job.company} /></h3>
+              <p className="exp-role">
+                {job.role} <span className="at">· {job.location}</span>
+              </p>
+              <ul className="exp-bullets" aria-label={`Responsibilities at ${job.company}`}>
+                {job.bullets.map((b) => (
+                  <li key={b}>{b}</li>
+                ))}
+              </ul>
+              <div className="tag-row" role="list" aria-label="Technologies used">
+                {job.tags.map((t) => (
+                  <span className="tag" key={t} role="listitem">{t}</span>
+                ))}
               </div>
-              <div className="edu-date">{job.period}</div>
             </article>
           ))}
         </div>

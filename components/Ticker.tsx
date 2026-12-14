@@ -1,13 +1,12 @@
 import { IconSpark } from "./Icons";
 
 const ITEMS = [
-  "Open to New Grad SWE roles",
   "Distributed Systems",
   "LLM Training & Inference",
   "Backend Engineering",
   "AI / Agentic Systems",
   "Cloud Infrastructure",
-  "Available May 2026",
+  "Full-Stack Product Development",
 ];
 
 const doubled = [...ITEMS, ...ITEMS];
